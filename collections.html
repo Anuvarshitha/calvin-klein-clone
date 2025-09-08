@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calvin Klein | Collections</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Calvin klein</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html" class="active">Collections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Collections Section -->
+  <section class="collections">
+    <h2>Our Collections</h2>
+
+    <!-- Search Bar -->
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn" data-category="all">All</button>
+      <button class="filter-btn" data-category="women">Women</button>
+      <button class="filter-btn" data-category="men">Men</button>
+      <button class="filter-btn" data-category="kids">kids</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="product-grid" id="productGrid">
+      <!-- Women -->
+      <div class="product-card" data-category="women">
+        <img src="./collections.pg1.webp" alt="jacket">
+        <h3>Belted Puffer Jacket</h3>
+      </div>
+      <div class="product-card" data-category="women">
+        <img src="./collections.pg2.webp" alt="pant">
+        <h3>Archive Logo French Terry Track Pant</h3>
+      </div>
+      <div class="product-card" data-category="women">
+        <img src="./collections.pg3.webp" alt="sweater">
+        <h3>Extra Fine Merino Blend Crewneck Sweater</h3>
+      </div>
+      <div class="product-card" data-category="women">
+        <img src="./collections.pg4.webp" alt="skirt">
+        <h3>Nylon Midi Pull-On Skirt</h3>
+      </div>
+
+      <!-- Men -->
+      <div class="product-card" data-category="men">
+        <img src="./collections.pg5.webp" alt="jeans">
+        <h3>Slim Fit Jeans</h3>
+      </div>
+      <div class="product-card" data-category="men">
+        <img src="./collections.pg6.webp" alt="jacket">
+        <h3>90s Denim Trucker Jacket</h3>
+      </div>
+      <div class="product-card" data-category="men">
+        <img src="./collections.pg7.webp" alt="jacket">
+        <h3>Hooded Puffer Jacket</h3>
+      </div>
+      <div class="product-card" data-category="men">
+        <img src="./collections.pg8.webp" alt="SS">
+        <h3>Monologo Premium Terry Quarter Zip Sweatshirt</h3>
+      </div>
+
+      <!-- Kids -->
+      <div class="product-card" data-category="kids">
+        <img src="./collections.pg9.webp" alt="hoodie">
+        <h3>Girls Fleece Logo Lounge Hoodie</h3>
+      </div>
+      <div class="product-card" data-category="kids">
+        <img src="./collections.pg10.webp" alt="pants">
+        <h3>Girls Denim Cargo Pants</h3>
+      </div>
+      <div class="product-card" data-category="kids">
+        <img src="./collections.pg11.webp" alt="shirt">
+        <h3>Boys Micro Pique Solid Polo Shirt
+</h3>
+      </div>
+      <div class="product-card" data-category="kids">
+        <img src="./collections.pg12.webp" alt="pants">
+        <h3>Boys Infinite Stretch Pants</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Calvin klein. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
